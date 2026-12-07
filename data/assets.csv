@@ -1,0 +1,220 @@
+asset_id,hostname,asset_type,zone,internet_facing,public_access,criticality,crown_jewel,business_service
+A0001,payments-db-01,Database,Restricted,FALSE,FALSE,5,TRUE,Real-Time Payments
+A0002,core-ledger-db-01,Database,Restricted,FALSE,FALSE,5,TRUE,Core Ledger
+A0003,card-vault-db-01,Database,Restricted,FALSE,FALSE,5,TRUE,Card Authorization
+A0004,swift-gw-01,Server,Restricted,FALSE,FALSE,5,TRUE,Real-Time Payments
+A0005,treasury-db-01,Database,Restricted,FALSE,FALSE,5,TRUE,Treasury
+A0006,dc-01,Domain Controller,Restricted,FALSE,FALSE,5,TRUE,Identity
+A0007,dc-02,Domain Controller,Restricted,FALSE,FALSE,5,TRUE,Identity
+A0008,dc-03,Domain Controller,Restricted,FALSE,FALSE,5,TRUE,Identity
+A0009,backup-vault-01,Server,Restricted,FALSE,FALSE,5,TRUE,Data Platform
+A0010,wealth-db-01,Database,Restricted,FALSE,FALSE,5,TRUE,Wealth Portal
+A0011,loan-db-01,Database,Restricted,FALSE,FALSE,5,TRUE,Lending
+A0012,hsm-admin-01,Server,Restricted,FALSE,FALSE,5,TRUE,Card Authorization
+A0013,rs-app-01,Server,Restricted,FALSE,FALSE,4,FALSE,Core Ledger
+A0014,rs-app-02,Server,Restricted,FALSE,FALSE,4,FALSE,Identity
+A0015,rs-app-03,Server,Restricted,FALSE,FALSE,4,FALSE,Treasury
+A0016,rs-app-04,Server,Restricted,FALSE,FALSE,4,FALSE,Wealth Portal
+A0017,rs-app-05,Server,Restricted,FALSE,FALSE,4,FALSE,Data Platform
+A0018,rs-app-06,Server,Restricted,FALSE,FALSE,4,FALSE,Identity
+A0019,rs-app-07,Server,Restricted,FALSE,FALSE,4,FALSE,Core Ledger
+A0020,rs-app-08,Server,Restricted,FALSE,FALSE,4,FALSE,HR Systems
+A0021,rs-app-09,Server,Restricted,FALSE,FALSE,4,FALSE,HR Systems
+A0022,rs-app-10,Server,Restricted,FALSE,FALSE,4,FALSE,Reporting
+A0023,rs-app-11,Server,Restricted,FALSE,FALSE,4,FALSE,Treasury
+A0024,rs-app-12,Server,Restricted,FALSE,FALSE,4,FALSE,HR Systems
+A0025,rs-app-13,Server,Restricted,FALSE,FALSE,4,FALSE,Online Banking
+A0026,rs-app-14,Server,Restricted,FALSE,FALSE,4,FALSE,Real-Time Payments
+A0027,vpn-gw-01,VPN Appliance,DMZ,TRUE,FALSE,4,FALSE,Identity
+A0028,web-01,Web Server,DMZ,TRUE,FALSE,3,FALSE,Mobile Banking API
+A0029,web-02,Web Server,DMZ,TRUE,FALSE,3,FALSE,Mobile Banking API
+A0030,web-03,Web Server,DMZ,TRUE,FALSE,3,FALSE,Mobile Banking API
+A0031,web-04,Web Server,DMZ,TRUE,FALSE,3,FALSE,Mobile Banking API
+A0032,web-05,Web Server,DMZ,TRUE,FALSE,3,FALSE,Mobile Banking API
+A0033,web-06,Web Server,DMZ,TRUE,FALSE,3,FALSE,Card Authorization
+A0034,web-07,Web Server,DMZ,TRUE,FALSE,3,FALSE,Mobile Banking API
+A0035,web-08,Web Server,DMZ,TRUE,FALSE,3,FALSE,Real-Time Payments
+A0036,web-09,Web Server,DMZ,TRUE,FALSE,3,FALSE,Online Banking
+A0037,web-10,Web Server,DMZ,TRUE,FALSE,3,FALSE,Card Authorization
+A0038,web-11,Web Server,DMZ,TRUE,FALSE,3,FALSE,Real-Time Payments
+A0039,web-12,Web Server,DMZ,TRUE,FALSE,3,FALSE,Real-Time Payments
+A0040,web-13,Web Server,DMZ,TRUE,FALSE,3,FALSE,Card Authorization
+A0041,web-14,Web Server,DMZ,TRUE,FALSE,3,FALSE,Real-Time Payments
+A0042,web-15,Web Server,DMZ,FALSE,FALSE,3,FALSE,Card Authorization
+A0043,web-16,Web Server,DMZ,FALSE,FALSE,3,FALSE,Mobile Banking API
+A0044,web-17,Web Server,DMZ,FALSE,FALSE,3,FALSE,Real-Time Payments
+A0045,web-18,Web Server,DMZ,FALSE,FALSE,3,FALSE,Mobile Banking API
+A0046,web-19,Web Server,DMZ,FALSE,FALSE,3,FALSE,Real-Time Payments
+A0047,web-20,Web Server,DMZ,FALSE,FALSE,3,FALSE,Online Banking
+A0048,api-gw-01,API Gateway,DMZ,TRUE,FALSE,4,FALSE,Mobile Banking API
+A0049,mail-relay-01,Mail Relay,DMZ,TRUE,FALSE,3,FALSE,HR Systems
+A0050,bkt-deploy-artifacts,Storage Bucket,Cloud,FALSE,TRUE,3,FALSE,Mobile Banking API
+A0051,bkt-marketing-assets,Storage Bucket,Cloud,FALSE,TRUE,3,FALSE,Real-Time Payments
+A0052,bkt-logs-archive,Storage Bucket,Cloud,FALSE,FALSE,3,FALSE,Wealth Portal
+A0053,bkt-data-exports,Storage Bucket,Cloud,FALSE,FALSE,3,FALSE,Core Ledger
+A0054,bkt-ml-features,Storage Bucket,Cloud,FALSE,FALSE,3,FALSE,Online Banking
+A0055,bkt-backups-cold,Storage Bucket,Cloud,FALSE,FALSE,3,FALSE,Online Banking
+A0056,bkt-statements,Storage Bucket,Cloud,FALSE,FALSE,3,FALSE,Reporting
+A0057,bkt-analytics-tmp,Storage Bucket,Cloud,FALSE,FALSE,3,FALSE,Card Authorization
+A0058,jmp-legacy-01,Jump Host,Corporate,FALSE,FALSE,4,FALSE,Identity
+A0059,jmp-ops-02,Jump Host,Corporate,FALSE,FALSE,4,FALSE,Identity
+A0060,ws-001,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0061,ws-002,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0062,ws-003,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0063,ws-004,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0064,ws-005,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0065,ws-006,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0066,ws-007,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0067,ws-008,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0068,ws-009,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0069,ws-010,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0070,ws-011,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0071,ws-012,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0072,ws-013,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0073,ws-014,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0074,ws-015,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0075,ws-016,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0076,ws-017,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0077,ws-018,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0078,ws-019,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0079,ws-020,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0080,ws-021,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0081,ws-022,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0082,ws-023,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0083,ws-024,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0084,ws-025,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0085,ws-026,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0086,ws-027,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0087,ws-028,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0088,ws-029,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0089,ws-030,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0090,ws-031,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0091,ws-032,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0092,ws-033,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0093,ws-034,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0094,ws-035,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0095,ws-036,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0096,ws-037,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0097,ws-038,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0098,ws-039,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0099,ws-040,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0100,ws-041,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0101,ws-042,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0102,ws-043,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0103,ws-044,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0104,ws-045,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0105,ws-046,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0106,ws-047,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0107,ws-048,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0108,ws-049,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0109,ws-050,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0110,ws-051,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0111,ws-052,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0112,ws-053,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0113,ws-054,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0114,ws-055,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0115,ws-056,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0116,ws-057,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0117,ws-058,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0118,ws-059,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0119,ws-060,Workstation,Corporate,FALSE,FALSE,2,FALSE,HR Systems
+A0120,app-001,App Server,Server,FALSE,FALSE,3,FALSE,Reporting
+A0121,app-002,Database,Server,FALSE,FALSE,3,FALSE,Data Platform
+A0122,app-003,App Server,Server,FALSE,FALSE,3,FALSE,Treasury
+A0123,app-004,Database,Server,FALSE,FALSE,3,FALSE,Core Ledger
+A0124,app-005,Database,Server,FALSE,FALSE,4,FALSE,Identity
+A0125,app-006,App Server,Server,FALSE,FALSE,3,FALSE,Reporting
+A0126,app-007,App Server,Server,FALSE,FALSE,4,FALSE,HR Systems
+A0127,app-008,Database,Server,FALSE,FALSE,3,FALSE,Identity
+A0128,app-009,App Server,Server,FALSE,FALSE,4,FALSE,Wealth Portal
+A0129,app-010,App Server,Server,FALSE,FALSE,3,FALSE,Card Authorization
+A0130,app-011,App Server,Server,FALSE,FALSE,4,FALSE,Data Platform
+A0131,app-012,App Server,Server,FALSE,FALSE,3,FALSE,Core Ledger
+A0132,app-013,Database,Server,FALSE,FALSE,3,FALSE,Core Ledger
+A0133,app-014,Database,Server,FALSE,FALSE,4,FALSE,HR Systems
+A0134,app-015,Database,Server,FALSE,FALSE,4,FALSE,Treasury
+A0135,app-016,App Server,Server,FALSE,FALSE,4,FALSE,Mobile Banking API
+A0136,app-017,App Server,Server,FALSE,FALSE,3,FALSE,HR Systems
+A0137,app-018,App Server,Server,FALSE,FALSE,3,FALSE,Real-Time Payments
+A0138,app-019,App Server,Server,FALSE,FALSE,4,FALSE,Mobile Banking API
+A0139,app-020,App Server,Server,FALSE,FALSE,4,FALSE,Mobile Banking API
+A0140,app-021,Database,Server,FALSE,FALSE,4,FALSE,Wealth Portal
+A0141,app-022,App Server,Server,FALSE,FALSE,3,FALSE,Core Ledger
+A0142,app-023,App Server,Server,FALSE,FALSE,4,FALSE,HR Systems
+A0143,app-024,App Server,Server,FALSE,FALSE,3,FALSE,Data Platform
+A0144,app-025,Database,Server,FALSE,FALSE,4,FALSE,Core Ledger
+A0145,app-026,App Server,Server,FALSE,FALSE,4,FALSE,Lending
+A0146,app-027,Database,Server,FALSE,FALSE,3,FALSE,Online Banking
+A0147,app-028,Database,Server,FALSE,FALSE,4,FALSE,Mobile Banking API
+A0148,app-029,Database,Server,FALSE,FALSE,4,FALSE,Mobile Banking API
+A0149,app-030,Database,Server,FALSE,FALSE,4,FALSE,Wealth Portal
+A0150,app-031,Database,Server,FALSE,FALSE,4,FALSE,Core Ledger
+A0151,app-032,App Server,Server,FALSE,FALSE,3,FALSE,Real-Time Payments
+A0152,app-033,App Server,Server,FALSE,FALSE,3,FALSE,Card Authorization
+A0153,app-034,App Server,Server,FALSE,FALSE,4,FALSE,Treasury
+A0154,app-035,App Server,Server,FALSE,FALSE,3,FALSE,HR Systems
+A0155,app-036,App Server,Server,FALSE,FALSE,4,FALSE,Reporting
+A0156,app-037,App Server,Server,FALSE,FALSE,4,FALSE,Online Banking
+A0157,app-038,Database,Server,FALSE,FALSE,3,FALSE,Online Banking
+A0158,app-039,Database,Server,FALSE,FALSE,3,FALSE,Lending
+A0159,app-040,App Server,Server,FALSE,FALSE,4,FALSE,Treasury
+A0160,app-041,Database,Server,FALSE,FALSE,4,FALSE,Real-Time Payments
+A0161,app-042,Database,Server,FALSE,FALSE,4,FALSE,Treasury
+A0162,app-043,App Server,Server,FALSE,FALSE,4,FALSE,HR Systems
+A0163,app-044,Database,Server,FALSE,FALSE,3,FALSE,Real-Time Payments
+A0164,app-045,App Server,Server,FALSE,FALSE,3,FALSE,Core Ledger
+A0165,app-046,App Server,Server,FALSE,FALSE,4,FALSE,Mobile Banking API
+A0166,app-047,App Server,Server,FALSE,FALSE,4,FALSE,Data Platform
+A0167,app-048,Database,Server,FALSE,FALSE,4,FALSE,Data Platform
+A0168,app-049,Database,Server,FALSE,FALSE,4,FALSE,Online Banking
+A0169,app-050,App Server,Server,FALSE,FALSE,3,FALSE,Reporting
+A0170,app-051,Database,Server,FALSE,FALSE,3,FALSE,Treasury
+A0171,app-052,App Server,Server,FALSE,FALSE,4,FALSE,Mobile Banking API
+A0172,app-053,App Server,Server,FALSE,FALSE,3,FALSE,Wealth Portal
+A0173,app-054,App Server,Server,FALSE,FALSE,4,FALSE,HR Systems
+A0174,app-055,App Server,Server,FALSE,FALSE,3,FALSE,Wealth Portal
+A0175,app-056,App Server,Server,FALSE,FALSE,4,FALSE,Lending
+A0176,app-057,Database,Server,FALSE,FALSE,4,FALSE,Core Ledger
+A0177,app-058,App Server,Server,FALSE,FALSE,3,FALSE,Wealth Portal
+A0178,app-059,App Server,Server,FALSE,FALSE,4,FALSE,Reporting
+A0179,app-060,Database,Server,FALSE,FALSE,4,FALSE,Core Ledger
+A0180,app-061,App Server,Server,FALSE,FALSE,3,FALSE,Mobile Banking API
+A0181,app-062,App Server,Server,FALSE,FALSE,3,FALSE,Treasury
+A0182,app-063,Database,Server,FALSE,FALSE,4,FALSE,Treasury
+A0183,app-064,App Server,Server,FALSE,FALSE,4,FALSE,Core Ledger
+A0184,app-065,Database,Server,FALSE,FALSE,3,FALSE,Treasury
+A0185,app-066,App Server,Server,FALSE,FALSE,4,FALSE,Data Platform
+A0186,app-067,App Server,Server,FALSE,FALSE,4,FALSE,Real-Time Payments
+A0187,app-068,App Server,Server,FALSE,FALSE,3,FALSE,Wealth Portal
+A0188,app-069,App Server,Server,FALSE,FALSE,3,FALSE,Data Platform
+A0189,app-070,App Server,Server,FALSE,FALSE,4,FALSE,Real-Time Payments
+A0190,app-071,Database,Server,FALSE,FALSE,4,FALSE,Mobile Banking API
+A0191,app-072,Database,Server,FALSE,FALSE,3,FALSE,Wealth Portal
+A0192,app-073,App Server,Server,FALSE,FALSE,4,FALSE,Wealth Portal
+A0193,app-074,App Server,Server,FALSE,FALSE,4,FALSE,Mobile Banking API
+A0194,app-075,Database,Server,FALSE,FALSE,4,FALSE,Treasury
+A0195,app-076,App Server,Server,FALSE,FALSE,3,FALSE,Treasury
+A0196,app-077,App Server,Server,FALSE,FALSE,4,FALSE,Identity
+A0197,app-078,App Server,Server,FALSE,FALSE,3,FALSE,Online Banking
+A0198,app-079,Database,Server,FALSE,FALSE,4,FALSE,Treasury
+A0199,app-080,App Server,Server,FALSE,FALSE,4,FALSE,HR Systems
+A0200,app-081,App Server,Server,FALSE,FALSE,3,FALSE,Wealth Portal
+A0201,app-082,Database,Server,FALSE,FALSE,4,FALSE,Data Platform
+A0202,app-083,App Server,Server,FALSE,FALSE,4,FALSE,Online Banking
+A0203,app-084,App Server,Server,FALSE,FALSE,3,FALSE,Reporting
+A0204,app-085,App Server,Server,FALSE,FALSE,3,FALSE,Identity
+A0205,app-086,App Server,Server,FALSE,FALSE,3,FALSE,Identity
+A0206,app-087,App Server,Server,FALSE,FALSE,4,FALSE,Reporting
+A0207,app-088,App Server,Server,FALSE,FALSE,3,FALSE,Lending
+A0208,app-089,App Server,Server,FALSE,FALSE,3,FALSE,Data Platform
+A0209,app-090,App Server,Server,FALSE,FALSE,4,FALSE,Online Banking
+A0210,app-091,App Server,Server,FALSE,FALSE,3,FALSE,Reporting
+A0211,app-092,Database,Server,FALSE,FALSE,4,FALSE,Identity
+A0212,app-093,App Server,Server,FALSE,FALSE,4,FALSE,Data Platform
+A0213,app-094,App Server,Server,FALSE,FALSE,3,FALSE,Identity
+A0214,app-095,App Server,Server,FALSE,FALSE,3,FALSE,HR Systems
+A0215,app-096,App Server,Server,FALSE,FALSE,3,FALSE,HR Systems
+A0216,app-097,App Server,Server,FALSE,FALSE,3,FALSE,Treasury
+A0217,app-098,Database,Server,FALSE,FALSE,3,FALSE,Treasury
+A0218,app-099,App Server,Server,FALSE,FALSE,4,FALSE,Core Ledger
+A0219,app-100,Database,Server,FALSE,FALSE,4,FALSE,Wealth Portal

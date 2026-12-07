@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="Attack Path Analysis">
+  <path d="M7 27 L16 18 L22 23 L29 9" fill="none" stroke="#2350D8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="7" cy="27" r="3.4" fill="#2350D8"/>
+  <circle cx="16" cy="18" r="3" fill="#F7F5EE" stroke="#2350D8" stroke-width="2.2"/>
+  <circle cx="22" cy="23" r="3" fill="#F7F5EE" stroke="#2350D8" stroke-width="2.2"/>
+  <rect x="25" y="5" width="8" height="8" rx="1" fill="#C8102E"/>
+</svg>

@@ -1,0 +1,35 @@
+/* Landing page. Shares the app's "blueprint" identity: paper and grid, graphite text, cobalt routes, red crown jewels. */
+:root{--bg:#F7F5EE;--panel:#FFFEFA;--fg:#2B2F36;--muted:#5B6472;--border:#CFCBBE;--primary:#2350D8;--jewel:#C8102E;
+  --grid:rgba(35,80,216,.07);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1626;--panel:#121C30;--fg:#E6E9F0;--muted:#A3ADC2;--border:#2A3858;
+  --primary:#7FA0F5;--jewel:#FF6B7F;--grid:rgba(127,160,245,.08)}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);line-height:1.55;font-size:16px;background-color:var(--bg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+a{color:var(--primary)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.hero{padding:28px 0 32px;border-bottom:2px solid var(--primary)}
+.hero img{width:220px;height:auto;display:block;margin-bottom:24px}
+.eyebrow{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin:0 0 8px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.15;margin:0 0 14px;max-width:24ch;letter-spacing:-.01em}
+h1::after{content:"";display:inline-block;width:.42em;height:.42em;background:var(--jewel);margin-left:.18em;vertical-align:.08em;border-radius:1px}
+.lead{font-size:17px;max-width:74ch;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.btn{display:inline-block;padding:10px 16px;border-radius:3px;font-weight:600;text-decoration:none;background:var(--primary);color:#fff}
+@media (prefers-color-scheme:dark){.btn{color:#0A1120}}
+.btn.ghost{background:transparent;border:1px solid var(--primary);color:var(--primary)}
+.disclaimer{font-size:13px;color:var(--muted);border-left:3px solid var(--primary);padding-left:10px;max-width:80ch}
+.facts-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font-size:13px}
+.facts-row span{border:1px solid var(--border);background:var(--panel);border-radius:999px;padding:3px 10px;color:var(--muted)}
+main{padding:24px 0 20px}
+h2{font-size:24px;margin:32px 0 10px}
+figure{margin:0 0 30px}
+figure img{width:100%;height:auto;border:1px solid var(--border);border-radius:3px;display:block;background:var(--panel)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.steps{padding-left:20px}
+.steps li{margin-bottom:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.cards div{background:var(--panel);border:1px solid var(--border);border-radius:3px;padding:12px 14px;font-size:14px}
+.cards strong{display:block;margin-bottom:4px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em}
+footer{border-top:1px solid var(--border);color:var(--muted);font-size:13px;padding:18px 0 30px}

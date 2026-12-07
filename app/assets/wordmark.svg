@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 40" role="img" aria-label="Attack Path Analysis">
+  <path d="M7 31 L16 22 L22 27 L29 13" fill="none" stroke="#2350D8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="7" cy="31" r="3.4" fill="#2350D8"/>
+  <circle cx="16" cy="22" r="3" fill="#F7F5EE" stroke="#2350D8" stroke-width="2.2"/>
+  <circle cx="22" cy="27" r="3" fill="#F7F5EE" stroke="#2350D8" stroke-width="2.2"/>
+  <rect x="25" y="9" width="8" height="8" rx="1" fill="#C8102E"/>
+  <text x="44" y="19" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#5A6578">Attack Path</text>
+  <text x="44" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2.4" fill="#2350D8">ANALYSIS</text>
+</svg>

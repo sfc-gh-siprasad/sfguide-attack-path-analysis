@@ -1,0 +1,149 @@
+vuln_id,asset_id,title,cvss_score,exploitable,known_exploited,effort_hours
+V0001,A0027,Authentication bypass in VPN appliance,9.8,TRUE,TRUE,4
+V0002,A0029,Privilege escalation in OS kernel,7.8,TRUE,FALSE,2
+V0003,A0030,Privilege escalation in OS kernel,7.8,TRUE,TRUE,2
+V0004,A0030,SMB remote code execution,8.8,TRUE,FALSE,3
+V0005,A0031,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0006,A0032,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0007,A0034,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0008,A0034,Missing security headers,4.3,FALSE,FALSE,1
+V0009,A0038,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0010,A0038,Missing security headers,4.3,FALSE,FALSE,1
+V0011,A0041,Deserialization flaw in message library,9.1,TRUE,TRUE,8
+V0012,A0042,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0013,A0043,Weak cipher suites,5.9,FALSE,FALSE,1
+V0014,A0044,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0015,A0044,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0016,A0046,Privilege escalation in OS kernel,7.8,TRUE,FALSE,2
+V0017,A0048,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0018,A0049,Missing security headers,4.3,FALSE,FALSE,1
+V0019,A0122,SMB remote code execution,8.8,TRUE,FALSE,3
+V0020,A0124,Deserialization flaw in message library,9.1,TRUE,FALSE,8
+V0021,A0126,SQL injection in reporting query,8.6,TRUE,TRUE,12
+V0022,A0127,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0023,A0127,SMB remote code execution,8.8,TRUE,FALSE,3
+V0024,A0129,Missing security headers,4.3,FALSE,FALSE,1
+V0025,A0131,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0026,A0131,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0027,A0133,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0028,A0138,Weak cipher suites,5.9,FALSE,FALSE,1
+V0029,A0138,Missing security headers,4.3,FALSE,FALSE,1
+V0030,A0139,Missing security headers,4.3,FALSE,FALSE,1
+V0031,A0143,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0032,A0145,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0033,A0145,Deserialization flaw in message library,9.1,TRUE,TRUE,8
+V0034,A0150,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0035,A0152,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0036,A0152,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0037,A0156,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0038,A0158,SMB remote code execution,8.8,TRUE,TRUE,3
+V0039,A0158,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0040,A0159,Missing security headers,4.3,FALSE,FALSE,1
+V0041,A0160,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0042,A0161,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0043,A0161,Weak cipher suites,5.9,FALSE,FALSE,1
+V0044,A0164,Missing security headers,4.3,FALSE,FALSE,1
+V0045,A0164,Weak cipher suites,5.9,FALSE,FALSE,1
+V0046,A0169,Missing security headers,4.3,FALSE,FALSE,1
+V0047,A0170,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0048,A0171,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0049,A0171,SQL injection in reporting query,8.6,TRUE,TRUE,12
+V0050,A0172,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0051,A0173,Deserialization flaw in message library,9.1,TRUE,FALSE,8
+V0052,A0174,Deserialization flaw in message library,9.1,TRUE,FALSE,8
+V0053,A0175,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0054,A0176,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0055,A0177,SMB remote code execution,8.8,TRUE,FALSE,3
+V0056,A0178,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0057,A0179,SMB remote code execution,8.8,TRUE,FALSE,3
+V0058,A0182,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0059,A0184,Missing security headers,4.3,FALSE,FALSE,1
+V0060,A0187,SMB remote code execution,8.8,TRUE,FALSE,3
+V0061,A0187,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0062,A0190,Privilege escalation in OS kernel,7.8,TRUE,FALSE,2
+V0063,A0190,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0064,A0191,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0065,A0195,Privilege escalation in OS kernel,7.8,TRUE,FALSE,2
+V0066,A0196,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0067,A0201,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0068,A0201,Deserialization flaw in message library,9.1,TRUE,FALSE,8
+V0069,A0202,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0070,A0203,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0071,A0204,Deserialization flaw in message library,9.1,TRUE,FALSE,8
+V0072,A0205,Privilege escalation in OS kernel,7.8,TRUE,FALSE,2
+V0073,A0206,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0074,A0209,Weak cipher suites,5.9,FALSE,FALSE,1
+V0075,A0212,Remote code execution in web framework,9.8,TRUE,TRUE,6
+V0076,A0212,Weak cipher suites,5.9,FALSE,FALSE,1
+V0077,A0213,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0078,A0213,SMB remote code execution,8.8,TRUE,FALSE,3
+V0079,A0215,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0080,A0216,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0081,A0217,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0082,A0218,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0083,A0218,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0084,A0060,Weak cipher suites,5.9,FALSE,FALSE,1
+V0085,A0064,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0086,A0064,Missing security headers,4.3,FALSE,FALSE,1
+V0087,A0065,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0088,A0065,Privilege escalation in OS kernel,7.8,TRUE,TRUE,2
+V0089,A0067,Weak cipher suites,5.9,FALSE,FALSE,1
+V0090,A0069,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0091,A0069,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0092,A0070,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0093,A0071,Missing security headers,4.3,FALSE,FALSE,1
+V0094,A0073,Missing security headers,4.3,FALSE,FALSE,1
+V0095,A0074,Deserialization flaw in message library,9.1,TRUE,FALSE,8
+V0096,A0074,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0097,A0075,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0098,A0076,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0099,A0079,Privilege escalation in OS kernel,7.8,TRUE,FALSE,2
+V0100,A0079,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0101,A0080,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0102,A0081,Weak cipher suites,5.9,FALSE,FALSE,1
+V0103,A0083,SMB remote code execution,8.8,TRUE,TRUE,3
+V0104,A0083,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0105,A0084,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0106,A0085,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0107,A0085,Deserialization flaw in message library,9.1,TRUE,TRUE,8
+V0108,A0086,Privilege escalation in OS kernel,7.8,TRUE,TRUE,2
+V0109,A0086,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0110,A0087,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0111,A0087,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0112,A0091,SMB remote code execution,8.8,TRUE,FALSE,3
+V0113,A0092,Privilege escalation in OS kernel,7.8,TRUE,TRUE,2
+V0114,A0096,Privilege escalation in OS kernel,7.8,TRUE,TRUE,2
+V0115,A0098,Remote code execution in web framework,9.8,TRUE,TRUE,6
+V0116,A0098,Privilege escalation in OS kernel,7.8,TRUE,TRUE,2
+V0117,A0099,Deserialization flaw in message library,9.1,TRUE,TRUE,8
+V0118,A0101,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0119,A0103,SQL injection in reporting query,8.6,TRUE,TRUE,12
+V0120,A0103,Missing security headers,4.3,FALSE,FALSE,1
+V0121,A0104,Deserialization flaw in message library,9.1,TRUE,TRUE,8
+V0122,A0104,Cross-site scripting in portal,6.1,FALSE,FALSE,6
+V0123,A0107,Deserialization flaw in message library,9.1,TRUE,FALSE,8
+V0124,A0107,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0125,A0110,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0126,A0110,Weak cipher suites,5.9,FALSE,FALSE,1
+V0127,A0112,Missing security headers,4.3,FALSE,FALSE,1
+V0128,A0113,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0129,A0114,SQL injection in reporting query,8.6,TRUE,TRUE,12
+V0130,A0114,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0131,A0116,Privilege escalation in OS kernel,7.8,TRUE,TRUE,2
+V0132,A0116,Privilege escalation in OS kernel,7.8,TRUE,TRUE,2
+V0133,A0117,Deserialization flaw in message library,9.1,TRUE,FALSE,8
+V0134,A0016,Deserialization flaw in message library,9.1,TRUE,TRUE,8
+V0135,A0016,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0136,A0018,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0137,A0020,Deserialization flaw in message library,9.1,TRUE,TRUE,8
+V0138,A0020,Missing security headers,4.3,FALSE,FALSE,1
+V0139,A0024,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0140,A0058,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0141,A0058,Remote code execution in web framework,9.8,TRUE,FALSE,6
+V0142,A0002,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0143,A0005,SQL injection in reporting query,8.6,TRUE,FALSE,12
+V0144,A0011,Privilege escalation in OS kernel,7.8,TRUE,FALSE,2
+V0145,A0001,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0146,A0003,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0147,A0004,Outdated TLS configuration,5.3,FALSE,FALSE,1
+V0148,A0012,Outdated TLS configuration,5.3,FALSE,FALSE,1

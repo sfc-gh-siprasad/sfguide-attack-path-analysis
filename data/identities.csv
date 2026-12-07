@@ -1,0 +1,83 @@
+identity_id,identity_name,identity_type,privileged
+I0001,helpdesk-ops,Admin,TRUE
+I0002,adm-ellery-old,Admin,TRUE
+I0003,svc-payments-deploy,Service account,TRUE
+I0004,hsm-officer,Admin,TRUE
+I0005,adm-brook,Admin,TRUE
+I0006,adm-calder,Admin,TRUE
+I0007,adm-dunmore,Admin,TRUE
+I0008,adm-fairbanks,Admin,TRUE
+I0009,adm-garrow,Admin,TRUE
+I0010,adm-hollis,Admin,TRUE
+I0011,adm-ingram,Admin,TRUE
+I0012,adm-juniper,Admin,TRUE
+I0013,adm-kestrel,Admin,TRUE
+I0014,adm-linwood,Admin,TRUE
+I0015,svc-reporting,Service account,TRUE
+I0016,svc-etl,Service account,FALSE
+I0017,svc-backup,Service account,FALSE
+I0018,svc-monitoring,Service account,TRUE
+I0019,svc-batch,Service account,FALSE
+I0020,svc-ledger-sync,Service account,FALSE
+I0021,svc-card-ops,Service account,TRUE
+I0022,svc-wealth-api,Service account,TRUE
+I0023,user-001,User,FALSE
+I0024,user-002,User,FALSE
+I0025,user-003,User,FALSE
+I0026,user-004,User,FALSE
+I0027,user-005,User,FALSE
+I0028,user-006,User,FALSE
+I0029,user-007,User,FALSE
+I0030,user-008,User,FALSE
+I0031,user-009,User,FALSE
+I0032,user-010,User,FALSE
+I0033,user-011,User,FALSE
+I0034,user-012,User,FALSE
+I0035,user-013,User,FALSE
+I0036,user-014,User,FALSE
+I0037,user-015,User,FALSE
+I0038,user-016,User,FALSE
+I0039,user-017,User,FALSE
+I0040,user-018,User,FALSE
+I0041,user-019,User,FALSE
+I0042,user-020,User,FALSE
+I0043,user-021,User,FALSE
+I0044,user-022,User,FALSE
+I0045,user-023,User,FALSE
+I0046,user-024,User,FALSE
+I0047,user-025,User,FALSE
+I0048,user-026,User,FALSE
+I0049,user-027,User,FALSE
+I0050,user-028,User,FALSE
+I0051,user-029,User,FALSE
+I0052,user-030,User,FALSE
+I0053,user-031,User,FALSE
+I0054,user-032,User,FALSE
+I0055,user-033,User,FALSE
+I0056,user-034,User,FALSE
+I0057,user-035,User,FALSE
+I0058,user-036,User,FALSE
+I0059,user-037,User,FALSE
+I0060,user-038,User,FALSE
+I0061,user-039,User,FALSE
+I0062,user-040,User,FALSE
+I0063,user-041,User,FALSE
+I0064,user-042,User,FALSE
+I0065,user-043,User,FALSE
+I0066,user-044,User,FALSE
+I0067,user-045,User,FALSE
+I0068,user-046,User,FALSE
+I0069,user-047,User,FALSE
+I0070,user-048,User,FALSE
+I0071,user-049,User,FALSE
+I0072,user-050,User,FALSE
+I0073,user-051,User,FALSE
+I0074,user-052,User,FALSE
+I0075,user-053,User,FALSE
+I0076,user-054,User,FALSE
+I0077,user-055,User,FALSE
+I0078,user-056,User,FALSE
+I0079,user-057,User,FALSE
+I0080,user-058,User,FALSE
+I0081,user-059,User,FALSE
+I0082,user-060,User,FALSE
