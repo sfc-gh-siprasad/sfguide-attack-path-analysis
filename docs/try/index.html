@@ -50,13 +50,14 @@
         <div class="card"><h2>Explain for the risk committee</h2>
           <button class="btn" id="explain">Explain this path</button>
           <ul class="steps-list" id="explain-steps" hidden></ul>
-          <div id="explanation" class="note-text"></div>
+          <div id="explanation" class="note-text" aria-live="polite"></div>
           <p class="sub" id="explain-hint">Turns the evidence into a short briefing: how an attacker would move, why it matters, and the cheapest change that breaks it.</p></div>
       </div>
     </section>
 
     <section id="planner" class="page" hidden aria-labelledby="title">
       <div class="kpis" id="plan-kpis"></div>
+      <p class="sr-only" id="plan-status" aria-live="polite"></p>
       <div class="card"><h2>Choke points</h2>
         <p class="sub">Each row is one change. Paths cut counts every path that uses a move the change removes. Jewels cut counts crown jewels left with no path if you make only this change.</p>
         <div class="scroll tall"><table id="choke"></table></div></div>
@@ -64,7 +65,7 @@
         <div class="card"><h2>Crown jewels after these fixes</h2><div class="scroll"><table id="after"></table></div></div>
         <div class="card"><h2>Record the plan</h2>
           <label class="lbl" for="plan-note">Note</label><textarea id="plan-note" placeholder="Owner, change window, and why these fixes"></textarea>
-          <p><button class="btn ghost" id="record" disabled>Record decision</button></p><div id="recorded"></div></div>
+          <p><button class="btn ghost" id="record" disabled>Record decision</button></p><div id="recorded" aria-live="polite"></div></div>
       </div>
     </section>
   </main>

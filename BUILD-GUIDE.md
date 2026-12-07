@@ -35,7 +35,7 @@ flowchart LR
 | Recursive CTE | `ATTACK_PATHS` | Every simple path from `INTERNET` to a crown jewel within 6 moves; cycles blocked with `ARRAY_CONTAINS` |
 | `LATERAL FLATTEN`, arrays | `CHOKE_POINTS` | Expanding each path's moves and fixes to count paths cut per fix |
 | Cortex `AI_COMPLETE` | `PATH_EXPLANATIONS`, app | Plain-English path briefings, stored for the easiest 10 |
-| Streamlit | `app/` | The workflow, locally or as Streamlit in Snowflake |
+| Streamlit | `app/` | The workflow, run locally against Sample data or Snowflake (Streamlit in Snowflake not yet tested) |
 
 **Governance.**
 - **Role:** everything runs as `ATTACK_PATH_ROLE`. It owns only the `ATTACK_PATH` database and can use only `ATTACK_PATH_WH` and `SNOWFLAKE.CORTEX_USER`.

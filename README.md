@@ -29,7 +29,7 @@ Helps security teams see the routes an attacker could take from the internet to 
 - **Sample mode:** Python 3 with `pip`.
 - **Live mode:**
   - A Snowflake account with Cortex `AI_COMPLETE` and access to the `llama3.3-70b` model, in your region or through cross-region inference. Check with `SHOW CORTEX BASE MODELS`. To use another model, edit Part E of `sql/setup.sql` and `MODEL` in `app/data_sources.py`.
-  - A role that can create a role, a warehouse and a database (for example `ACCOUNTADMIN`) for Part A of `sql/setup.sql`. Everything after that runs as the least-privilege role `ATTACK_PATH_ROLE`.
+  - `ACCOUNTADMIN` for Part A of `sql/setup.sql`. It is hard-coded in `sql/setup.sql` and `sql/cleanup.sql`. To use another role that can create and grant a role, a warehouse and a database, change the `USE ROLE` line in Part A of both files. Everything after Part A runs as the least-privilege role `ATTACK_PATH_ROLE`.
   - A Snowflake connection configured for the Snowflake connector or CLI.
 
 ## Quick start (Sample mode, no Snowflake account)
@@ -47,6 +47,7 @@ streamlit run app/streamlit_app.py
 ## Live mode
 
 1. Run `sql/setup.sql` top to bottom in a worksheet or with `snow sql -f sql/setup.sql`. No find-and-replace is needed.
+   It is safe to re-run: it reloads the data and runs `AI_COMPLETE` again for the 10 stored explanations (a small model cost each time), and it keeps the plans already recorded in `REMEDIATION_DECISIONS`.
 2. `pip install "snowflake-connector-python[pandas]"`
 3. Start the app:
 
@@ -54,7 +55,8 @@ streamlit run app/streamlit_app.py
    SNOWFLAKE_CONNECTION_NAME=<your_connection> streamlit run app/streamlit_app.py
    ```
 
-   It opens in Live mode. To run inside Snowflake, create a Streamlit in Snowflake app from `app/` with the `ATTACK_PATH_WH` warehouse and the `ATTACK_PATH_ROLE` role.
+   It opens in Live mode.
+4. Optional, not yet tested: to run inside Snowflake, create a Streamlit in Snowflake app from `app/` with the `ATTACK_PATH_WH` warehouse and the `ATTACK_PATH_ROLE` role. The app's queries use `?` bind variables, which is what Snowpark's `Session.sql` supports, and they were checked through a Snowpark session from a laptop. The deployed Streamlit in Snowflake runtime itself has not been tested.
 
 To see the results in SQL:
 
@@ -87,7 +89,7 @@ SELECT * FROM ATTACK_PATH.DATA.CHOKE_POINTS ORDER BY fix_rank LIMIT 10;
 
 - **Testing:** tested in December 2026 on one AWS US East 2 account, using cross-region inference for the model, with Snowflake CLI 3.31, Streamlit 1.67 and Python 3.15.
   - The SQL views and `app/paths.py` gave identical results for all 262 moves (endpoints, cost, fixes and evidence text), all 35 paths (order, cost and length), and all 31 choke points (ranking and counts).
-  - The background AI call was tested with the app running locally, not inside Streamlit in Snowflake.
+  - The Live queries were tested through both the Snowflake connector (the app's local path) and a Snowpark session (the path Streamlit in Snowflake uses), from a laptop. A deployed Streamlit in Snowflake app has not been tested.
 - **Path enumeration:**
   - Paths are capped at 6 moves and stop at the first crown jewel, so routes that pass through one crown jewel to reach another are not counted.
   - Enumerating every path is fine for a graph this size. For a large estate, cap by cost as well, or materialise `ATTACK_PATHS` on a schedule.

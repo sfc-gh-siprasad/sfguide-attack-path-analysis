@@ -55,8 +55,10 @@ def _session():
     if not name:
         raise LiveUnavailable("Set SNOWFLAKE_CONNECTION_NAME to a connection in your Snowflake config.")
     try:
+        # qmark binding (?) everywhere: Snowpark's Session.sql only supports ?, so one query text works on both paths.
         _CONN = snowflake.connector.connect(connection_name=name, role=ROLE, warehouse=WAREHOUSE, database=DB,
-                                            schema=SCHEMA, enable_server_session_keep_alive_auto_detection=False)
+                                            schema=SCHEMA, paramstyle="qmark",
+                                            enable_server_session_keep_alive_auto_detection=False)
     except Exception as exc:
         raise LiveUnavailable(f"Could not connect with '{name}': {exc}") from exc
     return "connector", _CONN
@@ -115,7 +117,7 @@ def live_graph() -> dict:
 
 
 def stored_explanation(path_id: str) -> str | None:
-    df = query(f"SELECT explanation FROM {DB}.{SCHEMA}.PATH_EXPLANATIONS WHERE path_id = %s", [path_id])
+    df = query(f"SELECT explanation FROM {DB}.{SCHEMA}.PATH_EXPLANATIONS WHERE path_id = ?", [path_id])
     return df.iloc[0]["explanation"] if len(df) else None
 
 
@@ -125,10 +127,10 @@ def explain_live(jewel_name: str, steps: str) -> str:
               f"path from the internet to {jewel_name} in plain English: how an attacker would move, why it matters, "
               "and the single change that would break it most cheaply. Use only these facts and do not invent any. "
               "Start directly with the explanation: no title or preamble. Steps: " + steps)
-    df = query("SELECT TRIM(AI_COMPLETE(%s, %s), '\" ') AS explanation", [MODEL, prompt])
+    df = query("SELECT TRIM(AI_COMPLETE(?, ?), '\" ') AS explanation", [MODEL, prompt])
     return df.iloc[0]["explanation"]
 
 
 def save_decision(fix_ids: list, before: int, after: int, note: str) -> None:
     query(f"INSERT INTO {DB}.{SCHEMA}.REMEDIATION_DECISIONS (fix_ids, paths_before, paths_after, note) "
-          "SELECT PARSE_JSON(%s), %s, %s, %s", [json.dumps(fix_ids), before, after, note])
+          "SELECT PARSE_JSON(?), ?, ?, ?", [json.dumps(fix_ids), before, after, note])

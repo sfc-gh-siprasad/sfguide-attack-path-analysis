@@ -3,7 +3,10 @@
 --   Role       ATTACK_PATH_ROLE  (least privilege for the example)
 --   Warehouse  ATTACK_PATH_WH    (XSMALL, 60 second auto-suspend)
 --   Database   ATTACK_PATH       (schema DATA): tables, views, path explanations
--- Part A needs a role that can create roles, warehouses and databases (for example ACCOUNTADMIN).
+-- Part A runs as ACCOUNTADMIN (hard-coded below). To use another role that can create roles, warehouses
+-- and databases and grant them, change the USE ROLE line in Part A here and in sql/cleanup.sql.
+-- Re-running this script reloads the data and runs AI_COMPLETE again for the 10 path explanations;
+-- decisions in REMEDIATION_DECISIONS are kept.
 -- Synthetic data only. Illustrative logic, not production, security or compliance advice.
 
 -- ============ Part A: admin ============
@@ -44,7 +47,8 @@ CREATE OR REPLACE TABLE CREDENTIALS (
   credential_type STRING, effort_hours NUMBER);
 CREATE OR REPLACE TABLE ACCESS_GRANTS (
   grant_id STRING PRIMARY KEY, identity_id STRING, asset_id STRING, access STRING, effort_hours NUMBER);
-CREATE OR REPLACE TABLE REMEDIATION_DECISIONS (
+-- IF NOT EXISTS: re-running setup keeps decisions already recorded from the app.
+CREATE TABLE IF NOT EXISTS REMEDIATION_DECISIONS (
   decision_id STRING DEFAULT UUID_STRING(), decided_at TIMESTAMP_NTZ DEFAULT CURRENT_TIMESTAMP(),
   fix_ids ARRAY, paths_before NUMBER, paths_after NUMBER, note STRING, decided_by STRING DEFAULT CURRENT_USER());
 

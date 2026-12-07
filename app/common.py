@@ -101,12 +101,12 @@ def path_mermaid(path, g: dict) -> str:
     return "\n".join(lines)
 
 
-def staged(steps: list, call=None, live_label: str = "Explanation") -> dict:
+def staged(steps: list, call=None, live_label: str = "Explanation", done_label=None) -> dict:
     """Run an AI step behind the same staged progress in both modes.
 
     Sample mode (call is None): show the steps over 4-8 seconds with jitter.
     Live mode: run call() in a worker thread, advance the same steps until it returns, then report
-    the measured latency. Returns {"value", "error", "seconds"}.
+    the measured latency. done_label(value, seconds) can name the outcome. Returns {"value", "error", "seconds"}.
     """
     start = time.monotonic()
     future = concurrent.futures.ThreadPoolExecutor(max_workers=1).submit(call) if call is not None else None
@@ -134,7 +134,8 @@ def staged(steps: list, call=None, live_label: str = "Explanation") -> dict:
         if error:
             outer.update(label=f"{live_label} failed after {seconds:.1f} s", state="error", expanded=False)
         elif future is not None:
-            outer.update(label=f"{live_label} ready in {seconds:.1f} s", state="complete", expanded=False)
+            label = done_label(value, seconds) if done_label else f"{live_label} ready in {seconds:.1f} s"
+            outer.update(label=label, state="complete", expanded=False)
         else:
             outer.update(label=f"Sample response in {seconds:.1f} s (simulated)", state="complete", expanded=False)
     return {"value": value, "error": str(error) if error else None, "seconds": seconds}

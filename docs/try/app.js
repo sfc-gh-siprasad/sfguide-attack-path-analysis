@@ -5,6 +5,7 @@
   var SHORT = { EXPOSED: "Exploit", PUBLIC: "Public read", LATERAL: "Network rule", CREDENTIAL: "Credential", ADMIN: "Admin" };
   var EDGE = {}; D.edges.forEach(function (e) { EDGE[e.edge_id] = e; });
   var CHOKE = S.chokePoints(D.paths, D.edges), chosen = new Set(), selJewel = D.paths[0].jewel, selPath = 0;
+  var explainRun = 0;  // bumped whenever the path changes, so a late result for an old path is dropped
   var TITLES = { overview: ["Exposure overview", "Routes an attacker could take from the internet to crown-jewel systems"],
                  explorer: ["Path explorer", "Follow any route hop by hop, with the evidence for each move"],
                  planner: ["Fix planner", "Pick the changes that break the most paths for the least effort"] };
@@ -127,7 +128,7 @@
       var t = svg("text", { x: x, y: y + 4, "text-anchor": "middle", class: "node-label" });
       var name = lab(node); t.textContent = name.length > 17 ? name.slice(0, 16) + "…" : name; s.appendChild(t);
       var tt = svg("title"); tt.textContent = name; t.appendChild(tt);
-      if (k === "jewel") { var c = svg("text", { x: x, y: y + 34, "text-anchor": "middle", class: "jewel-tag" }); c.textContent = "CROWN JEWEL"; s.appendChild(c); }
+      if (k === "jewel") { var c = svg("text", { x: x, y: y + 36, "text-anchor": "middle", class: "jewel-tag" }); c.textContent = "CROWN JEWEL"; s.appendChild(c); }
     });
     return s;
   }
@@ -148,24 +149,30 @@
       { key: "f", label: "From", cls: "mono" }, { key: "t", label: "To", cls: "mono" }, { key: "c", label: "Difficulty", num: true },
       { key: "ev", label: "Evidence" }, { key: "fx", label: "Fixes", cls: "mono" }],
       p.edges.map(function (eid, i) { var e = EDGE[eid]; return { i: i + 1, m: D.typeLabel[e.edge_type], f: lab(e.src), t: lab(e.dst), c: e.cost, ev: e.evidence, fx: e.fix_ids.join(", ") }; }));
+    explainRun++;
+    var btn = document.getElementById("explain"); btn.removeAttribute("aria-disabled");
     document.getElementById("explanation").textContent = ""; document.getElementById("explain-steps").hidden = true;
     document.getElementById("explain-hint").hidden = false;
   }
   document.getElementById("explain").addEventListener("click", function () {
     var btn = this, p = D.paths.filter(function (x) { return x.jewel === selJewel; })[selPath];
+    if (btn.getAttribute("aria-disabled") === "true") return;
+    var run = ++explainRun;
     var out = document.getElementById("explanation"), list = document.getElementById("explain-steps");
-    btn.disabled = true; out.textContent = ""; document.getElementById("explain-hint").hidden = true;
+    // aria-disabled instead of disabled, so keyboard focus stays on the button.
+    btn.setAttribute("aria-disabled", "true"); out.textContent = ""; document.getElementById("explain-hint").hidden = true;
     out.appendChild(el("div", { class: "skeleton" })); out.appendChild(el("div", { class: "skeleton" }));
     var steps = ["Collecting the evidence for each move", "Finding the cheapest fix on the path", "Writing the explanation with Cortex AI_COMPLETE"];
     var total = 4000 + Math.random() * 4000, start = Date.now(), i = 0;
     list.textContent = ""; list.hidden = false;
     var items = steps.map(function (s) { var li = el("li", {}, s); list.appendChild(li); return li; });
     (function next() {
+      if (run !== explainRun) return;  // the reader moved to another path
       if (i > 0) items[i - 1].className = "done";
       if (i === items.length) {
         out.textContent = "";
         out.appendChild(el("span", { class: "badge warn" }, "Sample AI response · " + ((Date.now() - start) / 1000).toFixed(1) + " s (simulated)"));
-        md(out, p.explanation); btn.disabled = false; return;
+        md(out, p.explanation); btn.removeAttribute("aria-disabled"); return;
       }
       items[i].className = "doing"; i += 1; setTimeout(next, total / steps.length);
     })();
@@ -182,8 +189,14 @@
       ["Fixes selected", String(chosen.size)], ["Estimated effort", effort + " h"]]);
     var tb = table(document.getElementById("choke"), [
       { key: "sel", label: "Fix", render: function (td, r) {
-          var cb = el("input", { type: "checkbox", "aria-label": "Select fix " + r.fix_id }); cb.checked = chosen.has(r.fix_id);
-          cb.addEventListener("change", function () { if (cb.checked) chosen.add(r.fix_id); else chosen.delete(r.fix_id); renderPlanner(); });
+          var cb = el("input", { type: "checkbox", "aria-label": "Select fix " + r.fix_id + ": " + r.fix, "data-fix": r.fix_id });
+          cb.checked = chosen.has(r.fix_id);
+          cb.addEventListener("change", function () {
+            if (cb.checked) chosen.add(r.fix_id); else chosen.delete(r.fix_id);
+            renderPlanner();
+            var again = document.querySelector('#choke input[data-fix="' + r.fix_id + '"]');
+            if (again) again.focus();
+          });
           td.appendChild(cb); } },
       { key: "type", label: "Type" }, { key: "fix", label: "Change" }, { key: "paths_cut", label: "Paths cut", num: true },
       { key: "share", label: "Share of paths", render: function (td, r) { bar(td, Math.round(100 * r.paths_cut / D.paths.length), 100); td.lastChild.textContent = Math.round(100 * r.paths_cut / D.paths.length) + "%"; } },
@@ -198,6 +211,8 @@
         return { n: j.name, b: b, a: a, s: !b ? "No path" : !a ? "Now unreachable" : "Still reachable" }; })
         .sort(function (x, y) { return (y.a - x.a) || (y.b - x.b); }));
     document.getElementById("record").disabled = chosen.size === 0;
+    document.getElementById("plan-status").textContent = chosen.size ? left.length + " of " + D.paths.length +
+      " paths remain; " + after + " of " + D.jewels.length + " crown jewels reachable." : "";
   }
   document.getElementById("record").addEventListener("click", function () {
     var left = S.applyFixes(D.paths, D.edges, chosen), r = document.getElementById("recorded"); r.textContent = "";
